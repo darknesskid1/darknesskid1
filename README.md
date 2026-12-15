@@ -8,6 +8,20 @@ Brazil · Python · Linux · Reproducible security experiments
 
 [English](#english) · [Português (Brasil)](#português-brasil)
 
+## Independent Security Research
+
+### From SEO Spam to Suspected Warden Stealer: A Case Study of HijackLoader and PaperPort DLL Sideloading
+
+This independent technical report examines three malware builds using static analysis and offline emulation. The evidence supports a probable, but unconfirmed, attribution to Warden Stealer.
+
+- **Author:** Wallison Avelino da Silva
+- **Published:** December 2026
+- **Publication type:** Independent technical report (not peer reviewed)
+- **Languages:** English and Brazilian Portuguese
+- **License:** CC BY 4.0
+
+[Read the report on Zenodo](https://doi.org/10.5281/zenodo.25225515) · [ORCID](https://orcid.org/0000-0001-9273-042X)
+
 ## English
 
 I build local-first defensive security tools and educational software. My research interests are AI system security, agent reliability, and auditable security automation. My goal is to turn these interests into reproducible experiments, documented results, and useful open-source contributions.

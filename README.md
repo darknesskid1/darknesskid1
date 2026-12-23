@@ -45,7 +45,7 @@ These are research directions, not claims of completed studies. Future public re
 
 - Python, Linux, SQL, networking, and defensive security fundamentals.
 - Google Cybersecurity and Google IT Support Professional Certificates.
-- Academic background in Mathematical and Earth Sciences at UFRJ (degree not completed).
+- Bachelor's student in Mathematical and Earth Sciences at UFRJ, with an emphasis in computing (in progress).
 
 ### Collaboration
 
@@ -76,7 +76,7 @@ Essas são linhas de pesquisa, não afirmações de estudos concluídos. Resulta
 
 - Python, Linux, SQL, redes e fundamentos de segurança defensiva.
 - Certificados profissionais Google Cybersecurity e Google IT Support.
-- Formação acadêmica em Ciências Matemáticas e da Terra na UFRJ (graduação não concluída).
+- Bacharelado em Ciências Matemáticas e da Terra na UFRJ, com ênfase em computação (em andamento).
 
 ### Colaboração
 
